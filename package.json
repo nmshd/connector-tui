@@ -38,8 +38,8 @@
     "yargs": "^18.0.0"
   },
   "devDependencies": {
-    "@js-soft/eslint-config-ts": "2.0.21",
-    "@js-soft/license-check": "1.0.18",
+    "@js-soft/eslint-config-ts": "2.0.22",
+    "@js-soft/license-check": "1.0.19",
     "@types/luxon": "3.7.6",
     "@types/node": "26.6.12",
     "@types/prompts": "2.4.9",
